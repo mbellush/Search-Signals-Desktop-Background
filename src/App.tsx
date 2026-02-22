@@ -9,29 +9,29 @@ const Logo = () => {
   return (
     <div className="relative flex items-center justify-center">
       {/* Pulsing Radar Effect */}
-      <div className="absolute left-[32px] top-[32px] -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+      <div className="absolute left-[96px] top-[96px] -translate-x-1/2 -translate-y-1/2 pointer-events-none">
         {[0, 1, 2].map((i) => (
           <motion.div
             key={i}
             className="absolute rounded-full border border-indigo-500/30"
-            initial={{ width: 48, height: 48, opacity: 0.5, scale: 1 }}
+            initial={{ width: 144, height: 144, opacity: 0.5, scale: 1 }}
             animate={{
-              width: 400,
-              height: 400,
+              width: 1200,
+              height: 1200,
               opacity: 0,
-              scale: 1.8,
+              scale: 2,
             }}
             transition={{
-              duration: 4,
+              duration: 5,
               repeat: Infinity,
-              delay: i * 1.33,
+              delay: i * 1.66,
               ease: "easeOut",
             }}
           />
         ))}
       </div>
 
-      <svg width="350" height="64" viewBox="0 0 350 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="relative z-10">
+      <svg width="1050" height="192" viewBox="0 0 350 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="relative z-10">
         {/* Icon Section */}
         <motion.g 
           id="icon"
